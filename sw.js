@@ -1,5 +1,5 @@
 // غيّر الرقم إذا عدلت ملفات اللعبة
-const CACHE = "empty-keyboard-1";
+const CACHE = "empty-keyboard-2";
 const FILES = ["./", "manifest.json", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-180.png"];
 const FONT = "https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap";
 
