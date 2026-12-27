@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "الكيبورد الفاضي",
+  "short_name": "الكيبورد الفاضي",
+  "description": "لعبة تعلمك أماكن حروف الكيبورد العربي لين تكتب بدون ما تناظر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffd23f",
+  "theme_color": "#ffd23f",
+  "categories": ["games", "education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
